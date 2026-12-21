@@ -2,9 +2,13 @@ from flask import Flask,render_template
 
 app=Flask(__name__)#flask storing in a variable as a object
 
-@app.route("/")#rendering template page
+@app.route("/")#rendering dynamic data
 def home():
-    return render_template("index.html")
+    name="Ayushi"
+    course="flask"
+    city="delhi"
+    age=28
+    return render_template("index.html",name=name,course=course,city=city,age=age)
 
 if __name__=="__main__":
     app.run(debug=True)
@@ -12,14 +16,3 @@ if __name__=="__main__":
     
     
 
-'''@app.route("/")#work in html
-def home():
-    return """
-<html>
-<head><title>Learning Flask</title></head>
-<body>
-<h1>
-Ayushi
-</h1></body>
-</html>"""
-'''
