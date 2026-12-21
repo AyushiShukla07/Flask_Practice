@@ -4,22 +4,9 @@ app=Flask(__name__)#flask storing in a variable as a object
 
 @app.route("/")#rendering dynamic data
 def home():
-    first_name="Ayushi"
-    last_name="Shukla"
-    course={
-    "flask",
-    "python",
-    "Django",
-    "FastAPI"
-    }
-    city="delhi"
-    price=500
-    return render_template("index.html",
-                           first_name=first_name,
-                           last_name=last_name,
-                           course=course,
-                           city=city,
-                           price=price)
+    is_logged_in=True
+    marks=75
+    return render_template("index.html",is_logged_in=is_logged_in,marks=marks)
 
 if __name__=="__main__":
     app.run(debug=True)
