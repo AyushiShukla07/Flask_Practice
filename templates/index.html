@@ -6,11 +6,18 @@
     <title>Hello World Page</title>
 </head>
 <body>
-    <h1>Hello, {{name}}</h1>
-    <h2>{{name}} your course is {{course}}</h2>
+    <p>{{"Welcome" + first_name}}</p>
+    <h1>{{first_name}} {{last_name}}</h1>
+    <h>{{first_name | upper}}</h>
+    <h>{{first_name |lower}}</h>
+    <h2>Total Course: {{course | length}}</h2>
+    <p>{{"Ayushi Shukla" | capitalize}}</p>
+    <p>{{"Ayushi Shukla" | title }}</p>
+   {#<h2>{{name}} your course is {{course}}</h2> #}
     <h3>your city is {{city}}</h3>
-    <h>age:{{age}}</h>
-    <p>This is my HTML Page</p>
+    <h>original price:{{price}}</h>
+    <p>GST included price:{{price+90}} </p>
+    <p>{{10+20}}</p>
 
 </body>
 </html>
