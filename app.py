@@ -4,19 +4,18 @@ app=Flask(__name__)#flask storing in a variable as a object
 
 @app.route("/")
 def home():
-    courses=[
-        "Python",
-        "Flask",
-        "React",
-        "Django"
-    ]
-    student={
-        "name":"Ayushi",
-        "course":"Flask",
-        "city":"kanpur"
-    }
-    
-    return render_template("index.html",courses=courses,student=student)
+    return render_template("index.html")
+
+@app.route("/about")
+def about():
+    return render_template("about.html")
+
+@app.route("/contact")
+def contact():
+    return render_template("contact.html")
+
+
+
 
 if __name__=="__main__":
     app.run(debug=True)
